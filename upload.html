@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Schedule Maker</title>
+        <!--css is used here with html to display horizontally and vertically centered box with text and a browser background-->
+        <style>
+            body{
+                background: url("bakgr.jpg");
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 90vh;
+                margin: 0;
+            }
+            .center-box{
+                text-align: center;
+                background-color: lightsteelblue;
+                padding: 40px;
+                border-radius: 10px;
+            }
+            h1{
+                font-family: "Comic Sans MS", cursive;	
+                color: #002D98;
+            }
+            h2{
+                font-family: "Comic Sans MS", cursive;
+                color: #002D98;
+	        }
+        </style>
+    </head>
+    <!--Text display and upload button form that is used in php file-->
+    <body>
+
+        <div class="center-box">
+
+        <h1>Welcome</h1>
+
+        <h2>Please Upload A New Patient List For The Day</h2>
+
+        <form action="uploadWork.php" method="post" enctype="multipart/form-data">
+            <input type="file" name="patientlist-full" accept=".txt">
+            <input type="submit" name="submit" value="Upload">
+        </form>
+
+        </div>
+
+    </body>
+</html>
